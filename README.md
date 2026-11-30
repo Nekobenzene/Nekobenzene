@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"愿你有好运气，如果没有，愿你在不幸中学会慈悲——也学会在雨天蹲窗台看水珠喵。"*
+> *"初心易得，始终难守——但守着守着我先睡一觉，喵。"*
 
 <!-- quote-of-day:end -->
 
