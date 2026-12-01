@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"初心易得，始终难守——但守着守着我先睡一觉，喵。"*
+> *"虎穴に入らずんば虎子を得ず。でも箱の中は安全第一、にゃあ。"*
 
 <!-- quote-of-day:end -->
 
