@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"虎穴に入らずんば虎子を得ず。でも箱の中は安全第一、にゃあ。"*
+> *"千里の道も一歩から。まずはエサ皿までの一歩、にゃ。"*
 
 <!-- quote-of-day:end -->
 
