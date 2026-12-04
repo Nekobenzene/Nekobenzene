@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"千里の道も一歩から。まずはエサ皿までの一歩、にゃ。"*
+> *"一期一会。今日の日向は今日しかない、にゃん。"*
 
 <!-- quote-of-day:end -->
 
