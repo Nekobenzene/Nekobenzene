@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"一期一会。今日の日向は今日しかない、にゃん。"*
+> *"案ずるより産むが易し。でも開けるより待つがもっと簡単。"*
 
 <!-- quote-of-day:end -->
 
