@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"案ずるより産むが易し。でも開けるより待つがもっと簡単。"*
+> *"塵も積もれば山となる。毛玉も積もればでっかい山になる。"*
 
 <!-- quote-of-day:end -->
 
