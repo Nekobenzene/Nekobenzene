@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"塵も積もれば山となる。毛玉も積もればでっかい山になる。"*
+> *"能ある鷹は爪を隠す。能ある猫は爪をしまって優雅に歩く。"*
 
 <!-- quote-of-day:end -->
 
