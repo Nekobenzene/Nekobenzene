@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"能ある鷹は爪を隠す。能ある猫は爪をしまって優雅に歩く。"*
+> *"泣く子も黙る。でも泣く子は黙っても、僕は鳴き続ける、にゃ。"*
 
 <!-- quote-of-day:end -->
 
