@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"泣く子も黙る。でも泣く子は黙っても、僕は鳴き続ける、にゃ。"*
+> *"善は急げ。ただし、急ぐ前に伸びを一つ。"*
 
 <!-- quote-of-day:end -->
 
