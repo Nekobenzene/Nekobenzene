@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"善は急げ。ただし、急ぐ前に伸びを一つ。"*
+> *"暖簾に腕押し。猫にはカリカリで釣るのが正解。"*
 
 <!-- quote-of-day:end -->
 
