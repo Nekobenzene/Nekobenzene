@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"暖簾に腕押し。猫にはカリカリで釣るのが正解。"*
+> *"目は口ほどに物を言う。目だけでエサをねだるテクニック。"*
 
 <!-- quote-of-day:end -->
 
