@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"目は口ほどに物を言う。目だけでエサをねだるテクニック。"*
+> *"急がば回れ。回り道にはいい日向ぼっこスポットがある。"*
 
 <!-- quote-of-day:end -->
 
