@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"急がば回れ。回り道にはいい日向ぼっこスポットがある。"*
+> *"身から出た錆。でも毛玉は吐き出せばスッキリ。"*
 
 <!-- quote-of-day:end -->
 
