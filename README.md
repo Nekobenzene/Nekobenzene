@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"身から出た錆。でも毛玉は吐き出せばスッキリ。"*
+> *"渡る世間に鬼はなし。でも掃除機は鬼よりも怖い、にゃ。"*
 
 <!-- quote-of-day:end -->
 
