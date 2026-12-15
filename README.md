@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"渡る世間に鬼はなし。でも掃除機は鬼よりも怖い、にゃ。"*
+> *"花鳥風月。全部見たけど、やっぱりエサの時間が一番、にゃん。"*
 
 <!-- quote-of-day:end -->
 
