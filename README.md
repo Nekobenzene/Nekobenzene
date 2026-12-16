@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"花鳥風月。全部見たけど、やっぱりエサの時間が一番、にゃん。"*
+> *"Morgen, morgen, nur nicht heute, sagen alle faulen Leute. Ich sage es auch, aber mit einem Schnurren, miau."*
 
 <!-- quote-of-day:end -->
 
