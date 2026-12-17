@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Morgen, morgen, nur nicht heute, sagen alle faulen Leute. Ich sage es auch, aber mit einem Schnurren, miau."*
+> *"Aller Anfang ist schwer. Aber der zweite Anfang ist leichter, besonders mit Katzenminze."*
 
 <!-- quote-of-day:end -->
 
