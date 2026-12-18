@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Aller Anfang ist schwer. Aber der zweite Anfang ist leichter, besonders mit Katzenminze."*
+> *"Wer nicht wagt, der nicht gewinnt. Wer aber miaut, der bekommt Futter, mrr."*
 
 <!-- quote-of-day:end -->
 
