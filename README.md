@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Wer nicht wagt, der nicht gewinnt. Wer aber miaut, der bekommt Futter, mrr."*
+> *"Der frühe Vogel fängt den Wurm. Die frühe Katze fängt den Sonnenfleck, miau."*
 
 <!-- quote-of-day:end -->
 
