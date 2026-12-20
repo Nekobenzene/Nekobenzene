@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Der frühe Vogel fängt den Wurm. Die frühe Katze fängt den Sonnenfleck, miau."*
+> *"Ende gut, alles gut. Und alles ist gut nach einem Nickerchen."*
 
 <!-- quote-of-day:end -->
 
