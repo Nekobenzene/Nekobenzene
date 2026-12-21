@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Ende gut, alles gut. Und alles ist gut nach einem Nickerchen."*
+> *"Übung macht den Meister. Übung macht auch den perfekten Sprung auf den Tisch."*
 
 <!-- quote-of-day:end -->
 
