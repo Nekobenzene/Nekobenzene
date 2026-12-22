@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Übung macht den Meister. Übung macht auch den perfekten Sprung auf den Tisch."*
+> *"Wer zuletzt lacht, lacht am besten. Wer zuletzt schnurrt, bekommt die meiste Streicheleinheit."*
 
 <!-- quote-of-day:end -->
 
