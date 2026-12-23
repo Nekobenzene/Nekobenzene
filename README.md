@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Wer zuletzt lacht, lacht am besten. Wer zuletzt schnurrt, bekommt die meiste Streicheleinheit."*
+> *"Selbst ist die Katze. Selbst öffnet sie die Schranktür, wenn es leise genug ist."*
 
 <!-- quote-of-day:end -->
 
