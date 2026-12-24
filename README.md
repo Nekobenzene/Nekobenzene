@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Selbst ist die Katze. Selbst öffnet sie die Schranktür, wenn es leise genug ist."*
+> *"Geduld bringt Rosen. Geduld bringt auch die Dose mit Thunfisch, miau."*
 
 <!-- quote-of-day:end -->
 
