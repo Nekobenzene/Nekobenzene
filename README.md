@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Geduld bringt Rosen. Geduld bringt auch die Dose mit Thunfisch, miau."*
+> *"Was du heute kannst besorgen, das verschiebe nicht auf morgen. Aber das Nickerchen verschiebe nie, mrrow."*
 
 <!-- quote-of-day:end -->
 
