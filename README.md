@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Was du heute kannst besorgen, das verschiebe nicht auf morgen. Aber das Nickerchen verschiebe nie, mrrow."*
+> *"Klein, aber fein. Klein, aber mit großen Pfotenabdrücken im Herzen."*
 
 <!-- quote-of-day:end -->
 
