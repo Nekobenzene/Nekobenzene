@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Klein, aber fein. Klein, aber mit großen Pfotenabdrücken im Herzen."*
+> *"In der Ruhe liegt die Kraft. Und im Schnurren liegt noch mehr Kraft."*
 
 <!-- quote-of-day:end -->
 
