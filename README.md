@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"In der Ruhe liegt die Kraft. Und im Schnurren liegt noch mehr Kraft."*
+> *"Gut Ding will Weile haben. Gutes Futter will sofort gegessen werden."*
 
 <!-- quote-of-day:end -->
 
