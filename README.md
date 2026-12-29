@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Gut Ding will Weile haben. Gutes Futter will sofort gegessen werden."*
+> *"Man soll den Tag nicht vor dem Abend loben. Man soll den Napf nicht vor dem Fressen leeren."*
 
 <!-- quote-of-day:end -->
 
