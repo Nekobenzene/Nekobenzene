@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Man soll den Tag nicht vor dem Abend loben. Man soll den Napf nicht vor dem Fressen leeren."*
+> *"Wer anderen eine Grube gräbt, fällt selbst hinein. Wer anderen auf den Schoß springt, bekommt Kuscheln."*
 
 <!-- quote-of-day:end -->
 
