@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Wer anderen eine Grube gräbt, fällt selbst hinein. Wer anderen auf den Schoß springt, bekommt Kuscheln."*
+> *"Keine Rose ohne Dornen. Kein Katzenleben ohne mindestens eine umgestoßene Vase."*
 
 <!-- quote-of-day:end -->
 
