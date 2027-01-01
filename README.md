@@ -115,7 +115,7 @@
 <!-- quote-of-day:start -->
 <h1 align="center">quote of the day</h1>
 
-> *"Keine Rose ohne Dornen. Kein Katzenleben ohne mindestens eine umgestoßene Vase."*
+> *"愿你被这个世界温柔以待，躲过所有的暗箭和冷水。"*
 
 <!-- quote-of-day:end -->
 
